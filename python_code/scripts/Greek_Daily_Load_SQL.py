@@ -14,8 +14,8 @@ import re
 # === SQL Server connection details ===
 server = os.environ.get("SQL_SERVER", "DEMO-SQL-01")
 database = '2526 GREEK'
-username = os.environ.get("SQL_USERNAME", "demo_user")
-password = os.environ.get("SQL_PASSWORD", "Example@123")
+username = os.environ["SQL_USERNAME"]
+password = os.environ["SQL_PASSWORD"]
 
 # Build SQLAlchemy engine
 params = urllib.parse.quote_plus(

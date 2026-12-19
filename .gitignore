@@ -14,3 +14,8 @@ venv/
 *.xls
 *.log
 data/
+
+# Synthetic demo data is safe to commit; demo outputs are rebuilt by the scripts
+!demo/sample_data/
+!demo/sample_data/*.csv
+demo/output/
